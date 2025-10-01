@@ -1,0 +1,52 @@
+{
+  "full_name": "Общество с ограниченной ответственностью «ПлеядаМед»",
+  "trade_name": "Dental Clinic",
+  "UNP": "Не указан на сайте",
+  "address": {
+    "legal": "220087, Республика Беларусь, г. Минск, пр-т Дзержинского, 115-463",
+    "postal": "220045, г. Минск, пр-т. Дзержинского, д.115, пом.463"
+  },
+  "phones": [
+    "+375 29 380-06-46",
+    "+375 17 310-08-00",
+    "+375 17 310-04-00"
+  ],
+  "emails": [
+    "iryna@dental-clinic.by"
+  ],
+  "website": "https://dental-clinic.by",
+  "years_in_business": "Более 3 лет (с 2021)",
+  "license": {
+    "number": "М-8323",
+    "date": "22.08.2019",
+    "issued_by": "Министерство здравоохранения Республики Беларусь"
+  },
+  "director": "Матусевич И.Л.",
+  "services": [
+    "Гигиена и профилактика",
+    "Терапевтическая стоматология",
+    "Эстетическая стоматология",
+    "Ортодонтия",
+    "Протезирование зубов",
+    "Хирургическая стоматология",
+    "Имплантация зубов"
+  ],
+  "working_hours": {
+    "monday": "09:00 — 20:00",
+    "tuesday": "09:00 — 20:00",
+    "wednesday": "09:00 — 20:00",
+    "thursday": "09:00 — 20:00",
+    "friday": "09:00 — 20:00",
+    "saturday": "По записи",
+    "sunday": "По записи"
+  },
+  "verified_sources": [
+    "https://dental-clinic.by/",
+    "https://dental-clinic.by/contacts/",
+    "https://dental-clinic.by/about/dogovor-oferty/"
+  ],
+  "social": {
+    "telegram": "https://t.me/ClinicAdminAiBot",
+    "instagram": "DentalClinic"
+  }
+}
